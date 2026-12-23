@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+projects/
+output/
+.env*
+*.mp4
+*.mov
+*.zip
+*.m4a
+*.wav

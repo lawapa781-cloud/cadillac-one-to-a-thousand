@@ -1,0 +1,4 @@
+interface:
+  display_name: "从一张照片到一千个瞬间"
+  short_description: "让照片沿光线逐格亮起，镜头拉远，最后汇成一个标志"
+  default_prompt: "请用 $cadillac-one-to-a-thousand 带我做一支照片汇成标志的短片。第一轮只问我想讲什么主题，等我回答。"

@@ -1,0 +1,38 @@
+[
+  {
+    "name": "01-platform",
+    "prompt": "Locked vertical overhead sports cinematography. Start exactly on the supplied frame. The adult competitive platform diver stays centered, looking down into the pool. Deep blue water is alive throughout, small irregular ripples and moving shafts of light catch the lane lines. His shoulder blades visibly rise and settle with a measured breath as his toes grip the edge. At 2.5 seconds he smoothly sweeps his arms back and flexes both knees, gathering himself. At 3.7 seconds he commits and springs forward off the platform in one clean, anatomically natural forward dive towards the top of frame. The camera stays absolutely motionless looking straight down, never follows him. Five seconds, one continuous realistic take, unchanged scale, geometry and colors, no cuts or added graphics. Only quiet natural swimming hall ambience, soft rippling water and one restrained exhale. No speech, no music, no crowd, no loud impact."
+  },
+  {
+    "name": "02-driver",
+    "prompt": "Inside a red helmet, the female racing driver blinks once deliberately in the first second, her eyes locking ahead as a soft reflection passes across the visor. Her jaw sets. Keep her head still. Audio: muted distant engine idle and a quiet breath. Use the exact supplied image as frame one. Restrained photoreal cinematic movement begins immediately. One five-second continuous take, locked camera, no pan, zoom, cuts, text or color changes. Keep identity, clothes, framing and natural light. Quiet location sound only. No music or voices."
+  },
+  {
+    "name": "03-singer",
+    "prompt": "A female vocalist before the first note. She inhales visibly, shoulders and chin lift a little, lips part, eyes close briefly, the microphone does not move. Silent anticipation. Audio: a quiet intake of breath and theatre room tone only, no singing. Use the exact supplied image as frame one. Restrained photoreal cinematic movement begins immediately. One five-second continuous take, locked camera, no pan, zoom, cuts, text or color changes. Keep identity, clothes, framing and natural light. Quiet location sound only. No music or voices."
+  },
+  {
+    "name": "04-swimmer",
+    "prompt": "In this extreme close-up of a swimmer with a dark blue dive mask, a small stream of real silver bubbles rises along the edge of the mask immediately. Bright rippling sunlight travels over the glass as the eyes glance upwards. Audio: gently muffled underwater bubbles. Use the exact supplied image as frame one. Restrained photoreal cinematic movement begins immediately. One five-second continuous take, locked camera, no pan, zoom, cuts, text or color changes. Keep identity, clothes, framing and natural light. Quiet location sound only. No music or voices."
+  },
+  {
+    "name": "05-traveler",
+    "prompt": "High angle on a traveller in a blue railway concourse. He takes the first two unhurried steps away from us, pulling his bright yellow rolling case across the polished floor. Rolling reflections and shadow shift naturally with each step. Audio: soft suitcase wheels and muted footsteps, empty station. Use the exact supplied image as frame one. Restrained photoreal cinematic movement begins immediately. One five-second continuous take, locked camera, no pan, zoom, cuts, text or color changes. Keep identity, clothes, framing and natural light. Quiet location sound only. No music or voices."
+  },
+  {
+    "name": "06-sprinter",
+    "prompt": "Side profile in slow motion. The adult para sprinter loads his curved black running blade, then pushes off for a decisive first stride to the right. Show the blade flex and recover. Keep exactly the same prosthesis and other natural leg, precise biomechanics. Audio: a gentle track footfall and exhale. Use the exact supplied image as frame one. Restrained photoreal cinematic movement begins immediately. One five-second continuous take, locked camera, no pan, zoom, cuts, text or color changes. Keep identity, clothes, framing and natural light. Quiet location sound only. No music or voices."
+  },
+  {
+    "name": "07-violin",
+    "prompt": "The violinist seen from behind moves from the wing two measured steps onto the stage, carrying his violin at his side. Curtain edge stirs, rich natural light envelops his shoulders. Keep the auditorium empty. Audio: soft shoe on wooden floor and theatre hush only. Use the exact supplied image as frame one. Restrained photoreal cinematic movement begins immediately. One five-second continuous take, locked camera, no pan, zoom, cuts, text or color changes. Keep identity, clothes, framing and natural light. Quiet location sound only. No music or voices."
+  },
+  {
+    "name": "08-camera",
+    "prompt": "A silver-haired wildlife photographer in soft golden sunshine. She gently tilts her camera upwards in the first second while tracking elephants moving slowly in the distance, then takes one photo. No flash. A breeze stirs the grass and her silver hair. Natural skin and light. One uninterrupted 5 second shot from the exact first frame, locked off, fixed composition and lens, no zoom or cuts. Sound: quiet grassland breeze and one soft camera shutter, no music or voices. No lettering."
+  },
+  {
+    "name": "09-boat",
+    "prompt": "An older fisherman braces his boots and leans into a small wooden boat to push it out, a cold wave breaks into white spray around his ankles and the boat shifts forward slightly. Keep his hands on the gunwale. Audio: very soft ocean wash and wet stones. Use the exact supplied image as frame one. Restrained photoreal cinematic movement begins immediately. One five-second continuous take, locked camera, no pan, zoom, cuts, text or color changes. Keep identity, clothes, framing and natural light. Quiet location sound only. No music or voices."
+  }
+]
